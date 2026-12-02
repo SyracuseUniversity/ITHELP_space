@@ -4,8 +4,8 @@ confluence_id: "159941112"
 space_key: "ITHELP"
 space_name: "Information Technology Support"
 source_url: "https://su-jsm.atlassian.net/wiki/spaces/ITHELP/pages/159941112/Multifactor+Authentication+MFA"
-version: 144
-last_modified: "2026-10-09T15:57:57.506Z"
+version: 145
+last_modified: "2026-12-01T20:06:51.686Z"
 status: "current"
 parent_id: "159940932"
 labels:
@@ -41,7 +41,7 @@ Syracuse University supports several ways to verify your identity. You need at l
 Setup is easiest when you have both a computer and your phone in front of you. You will scan a QR code from your computer screen with your phone.
 
 1. Download Microsoft Authenticator from the [App Store (iPhone/iPad)](https://apps.apple.com/us/app/microsoft-authenticator/id983156458) or [Google Play (Android)](https://play.google.com/store/apps/details?id=com.azure.authenticator)
-2. On your computer, go to [mfa.syr.edu](https://mfa.syr.edu) and sign in
+2. On your computer, go to [mfa.syr.edu](https://mysignins.microsoft.com/security-info?tenantId=syr.edu) and sign in
 3. Select **Add sign-in method**, then choose **Authenticator app**
 
    ![Add a sign-in method dialog listing six options Passkey in Microsoft Authenticator, Passkey, Microsoft Authenticator (highlighted), Hardware token, Alternate phone, and Office phone, with a link to learn more about each method](https://answers.atlassian.syr.edu/wiki/download/attachments/159941112/Screenshot%202026-09-30%20142454.png?api=v2)
@@ -102,7 +102,7 @@ For more help, see [MFA Setup using iOS Keychain/Passwords app](https://answers.
 
 ## Got a new phone?
 
-If you replaced your phone and Authenticator is no longer working, see [New Phone and the Authenticator App Isn't Working?](https://answers.atlassian.syr.edu/wiki/spaces/ITHELP/pages/299630762/New+Phone+and+the+Authenticator+App+Isn+t+Working) for steps to restore access.
+If you replaced your phone and Authenticator is no longer working, see [New Phone and the Authenticator App Isn't Working?](https://answers.atlassian.syr.edu/wiki/spaces/ITHELP/pages/299630762/Getting+a+New+Phone+and+Using+the+Microsoft+Authenticator+App) for steps to restore access.
 
 To avoid this in the future, register a second sign-in method as a backup, like a passkey in your password manager or on your laptop. That way you can still sign in and set up Authenticator again on your new phone without calling the help desk.
 
@@ -122,7 +122,7 @@ If you have a situation that prevents you from using any of the methods listed o
 
 Add, change, or remove your verification methods at any time at [mfa.syr.edu](https://mfa.syr.edu).
 
-To choose which method you're asked for first, see <https://answers.atlassian.syr.edu/wiki/spaces/CIS/pages/1462796327>.
+To choose which method you're asked for first, see [Changing Your Default Sign-in Method](https://answers.atlassian.syr.edu/wiki/spaces/ITHELP/pages/1462796327/Changing+Your+Default+Sign-in+Method).
 
 ---
 
