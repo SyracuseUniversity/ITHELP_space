@@ -4,8 +4,8 @@ confluence_id: "360743269"
 space_key: "ITHELP"
 space_name: "Information Technology Support"
 source_url: "https://su-jsm.atlassian.net/wiki/spaces/ITHELP/pages/360743269/MFA+Setup+using+iOS+Keychain+Passwords+app"
-version: 1
-last_modified: "2025-05-02T13:52:51.503Z"
+version: 3
+last_modified: "2026-12-02T15:11:42.152Z"
 status: "current"
 parent_id: "159941112"
 ---
@@ -26,25 +26,13 @@ It will then instruct you to install the app. On this dialog there is an option 
 
 It will then give an option to set up your account. You would proceed by clicking the “Next” button.
 
-![copy_and_paste.PNG](https://answers.atlassian.syr.edu/wiki/download/attachments/360743269/copy_and_paste.PNG?api=v2)
+![QR code.PNG](https://answers.atlassian.syr.edu/wiki/download/attachments/360743269/QR%20code.PNG?api=v2)![QR code scroll.PNG](https://answers.atlassian.syr.edu/wiki/download/attachments/360743269/QR%20code%20scroll.PNG?api=v2)
 
-It should now present you with a dialog that displays the secret key needed to set up the verification code. If you touch the icon bellow the secret key it will copy it to the clipboard.
+It should now show a QR code. If you long press the QR code in Safari it will bring up a menu. You will need to scroll to the bottom of the menu where there is an option to “Add verification Code in Passwords”. Choose this option.
 
 ![password_app.PNG](https://answers.atlassian.syr.edu/wiki/download/attachments/360743269/password_app.PNG?api=v2)
 
-If you have a login saved already in your keychain or passwords app for the Microsoft login you would need to go into either the app or the Passwords portion in Settings and search for the correct Microsoft login.
-
-![edit login.PNG](https://answers.atlassian.syr.edu/wiki/download/attachments/360743269/edit%20login.PNG?api=v2)
-
-You would need to choose to edit the saved password with the “Edit” button in the top right.
-
-![set_up_code.PNG](https://answers.atlassian.syr.edu/wiki/download/attachments/360743269/set_up_code.PNG?api=v2)
-
-When editing the saved login choose the “Set Up Code” option.
-
-![paste key.PNG](https://answers.atlassian.syr.edu/wiki/download/attachments/360743269/paste%20key.PNG?api=v2)
-
-In the dialog that pops up paste in the secret key that had been copied and confirm with “Use Setup Key” After that is done you can save the edit you made to the login.
+If you have a login saved already in your keychain or passwords app for the Microsoft login you it should present that as the top pick to associate the verification code with that login. If you don’t have a login saved you would need to create a new one and after creation or adding passwords should show the 6 digit passcode that is generated with that login.
 
 ![enter code.PNG](https://answers.atlassian.syr.edu/wiki/download/attachments/360743269/enter%20code.PNG?api=v2)
 

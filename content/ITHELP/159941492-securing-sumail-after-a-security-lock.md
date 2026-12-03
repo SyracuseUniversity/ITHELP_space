@@ -4,8 +4,8 @@ confluence_id: "159941492"
 space_key: "ITHELP"
 space_name: "Information Technology Support"
 source_url: "https://su-jsm.atlassian.net/wiki/spaces/ITHELP/pages/159941492/Securing+SUMail+After+A+Security+Lock"
-version: 33
-last_modified: "2026-10-29T13:06:14.000Z"
+version: 34
+last_modified: "2026-12-02T13:41:45.353Z"
 status: "current"
 parent_id: "159941384"
 labels:
@@ -39,9 +39,9 @@ When sending this document link to someone whose account has been locked by Secu
 
    1. **Please note:** After changing your password it can take up to one hour for our email system to recognize that new password. If you are unable to log in right away please check back in one hour.
    2. **Please note:** If you have not yet set up Microsoft Two-Factor Authentication (more information here: <https://su-jsm.atlassian.net/wiki/x/_IGICQ>), you will be prompted to do so before being able to login.
-2. Select the gear icon in the upper right corner and choose "Mail" from the menu. 
+2. Select the (…) icon in the upper right corner and then click on “Settings”.
 
-   ![Gear icon at top right corner](https://answers.atlassian.syr.edu/wiki/download/attachments/159941492/Screenshot%202025-07-30%20103948.png?api=v2)
+   ![The 3 dots icon circled followed by Settings circled](https://answers.atlassian.syr.edu/wiki/download/attachments/159941492/Screenshot%202026-12-02%20083435.png?api=v2)
 3. Select "Rules" and ensure that unless you created a specific rule,  "You haven't created any rules yet" is listed.
 
    ![Mail Rules Setting](https://answers.atlassian.syr.edu/wiki/download/attachments/159941492/SUMail_Security_rules.JPG?api=v2)
